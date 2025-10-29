@@ -1,0 +1,4 @@
+GT4500,10,0,10,1 #testing if fail rate = 1 results in a fail,but a success on the next torpedo
+TORPEDO,SINGLE
+TORPEDO,SINGLE
+TORPEDO,SINGLE

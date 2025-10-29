@@ -1,0 +1,4 @@
+GT4500,10,0,10,1 # test if fire all works when fail rate of one torp = 1
+TORPEDO,ALL
+TORPEDO,SINGLE
+TORPEDO,SINGLE
